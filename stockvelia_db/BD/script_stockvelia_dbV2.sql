@@ -69,6 +69,7 @@ CREATE TABLE IF NOT EXISTS public.categorias (
     id_empresa INTEGER NOT NULL,
     nombre VARCHAR(100) NOT NULL,
     descripcion TEXT,
+    imagen TEXT,
     CONSTRAINT uc_nombre_empresa UNIQUE (nombre, id_empresa),
     CONSTRAINT uq_categorias_empresa_id UNIQUE (id_empresa, id_categoria),
     CONSTRAINT fk_categorias_empresa
